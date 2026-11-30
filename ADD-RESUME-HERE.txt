@@ -1,0 +1,1 @@
+Place your latest resume PDF in this folder. Then add a visible resume link in index.html.

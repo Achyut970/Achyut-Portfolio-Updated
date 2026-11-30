@@ -1,0 +1,1 @@
+Place verified certificate PDFs or images in this folder. Add certificate cards and links in index.html only after confirming the certificate names and issuing organisations.
